@@ -1,3 +1,4 @@
 # Changelog
 
 - 2024-12-11: style landing page
+- 2024-12-13: add opensea metadata fields
