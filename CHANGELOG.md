@@ -6,3 +6,4 @@
 - 2024-12-17: add security notes
 - 2024-12-17: wire up wallet connect
 - 2024-12-17: add CI workflow
+- 2025-01-02: add initial project scaffold
