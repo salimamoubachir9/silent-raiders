@@ -11,3 +11,4 @@
 - 2025-01-05: improve error handling in deploy script
 - 2025-01-05: add collection config
 - 2025-01-07: bump dependency versions
+- 2025-01-07: bump dependency versions
